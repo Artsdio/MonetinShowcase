@@ -4,10 +4,10 @@
     "heroLabel": "MONETIN SHOWCASE",
     "heroTitleParts": { "prefix": "Karya siap pakai, hasil", "italicWord": "kurasi", "suffix": "member." },
     "heroSubtitle": "Direktori produk digital, jasa, template, dan AI tools dari kreator Monetin untuk pembeli pertamanya.",
-    "submitUrl": "https://forms.example.com/monetin-showcase",
+    "submitUrl": "https://github.com/Artsdio/MonetinShowcase",
     "policies": [
-      { "label": "Kebijakan Privasi", "url": "https://example.com/privasi" },
-      { "label": "Syarat & Ketentuan", "url": "https://example.com/sk" }
+      { "label": "Kebijakan Privasi", "url": "https://github.com/Artsdio/MonetinShowcase#readme" },
+      { "label": "Syarat & Ketentuan", "url": "https://github.com/Artsdio/MonetinShowcase#SyaratKetentuan" }
     ]
   },
   "categories": [
