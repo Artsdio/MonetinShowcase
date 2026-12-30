@@ -1,1 +1,69 @@
+<!doctype html>
+<html lang="id" data-theme="day">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Monetin Showcase — Direktori Karya Member</title>
+  <meta name="description" content="Etalase hasil kurasi produk digital, jasa, template, dan AI tools dari kreator Monetin." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./assets/css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Langsung ke konten</a>
 
+  <header class="site-header" id="site-header">
+    <div class="header-bg" aria-hidden="true"></div>
+    <div class="container header-inner">
+      <div class="topbar">
+        <a class="brand" href="#/" aria-label="Kembali ke Halaman Utama Monetin Showcase">
+          <span class="brand-mark" aria-hidden="true">M</span>
+          <span class="brand-text">Monetin Showcase</span>
+        </a>
+
+        <nav class="topbar-nav" id="dynamic-nav" aria-label="Navigasi utama"></nav>
+
+        <div class="topbar-actions">
+          <button
+            type="button"
+            class="theme-toggle"
+            id="theme-toggle"
+            aria-pressed="false"
+            aria-label="Ganti tema Day atau Night"
+          >
+            <span class="theme-icon" id="theme-icon" aria-hidden="true">◐</span>
+            <span id="theme-label">Night</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="hero-slot"></div>
+    </div>
+  </header>
+
+  <div class="subbar-slot" id="subbar-slot"></div>
+
+  <main id="main-content" class="container main-content" tabindex="-1">
+    <div id="app-view" aria-live="polite"></div>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <div class="modal" id="video-modal" role="dialog" aria-modal="true" aria-labelledby="video-modal-title" hidden>
+    <div class="modal-backdrop" data-close-modal="true"></div>
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <p class="modal-kicker" id="video-modal-creator"></p>
+          <h3 id="video-modal-title"></h3>
+        </div>
+        <button type="button" class="icon-btn" id="close-video-modal" aria-label="Tutup pratinjau video">✕</button>
+      </div>
+      <div class="modal-body" id="video-modal-body"></div>
+    </div>
+  </div>
+
+  <script type="module" src="./assets/js/app.js"></script>
+</body>
+</html>
