@@ -4,10 +4,10 @@
     "heroLabel": "MONETIN SHOWCASE",
     "heroTitleParts": { "prefix": "Karya siap pakai, hasil", "italicWord": "kurasi", "suffix": "member." },
     "heroSubtitle": "Direktori produk digital, jasa, template, dan AI tools dari kreator Monetin untuk pembeli pertamanya.",
-    "submitUrl": "https://artsdio.github.io/MonetinShowcase/",
+    "submitUrl": "https://github.com/Artsdio/MonetinShowcase/issues",
     "policies": [
       { "label": "Kebijakan Privasi", "url": "https://github.com/Artsdio/MonetinShowcase#readme" },
-      { "label": "Syarat & Ketentuan", "url": "https://github.com/Artsdio/MonetinShowcase#SyaratKetentuan" }
+      { "label": "Syarat & Ketentuan", "url": "https://github.com/Artsdio/MonetinShowcase#readme" }
     ]
   },
   "categories": [
@@ -17,12 +17,12 @@
     { "id": "cat-ai-tools", "slug": "ai-tools", "name": "AI Tools" }
   ],
   "creators": [
-    { "id": "cr-01", "name": "Nadia Kusuma", "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=240&q=80", "specialty": "Design Systems & UI Kit", "bio": "Membantu tim kecil merilis antarmuka konsisten lebih cepat.", "contactLabel": "Hubungi Nadia", "contactUrl": "https://example.com/kontak/nadia" },
-    { "id": "cr-02", "name": "Raka Pratama", "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=240&q=80", "specialty": "Full-Stack & Automation", "bio": "Membangun utilitas web ringan dan otomasi alur kerja.", "contactLabel": "Hubungi Raka", "contactUrl": "https://example.com/kontak/raka" },
-    { "id": "cr-03", "name": "Sinta Wijaya", "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=240&q=80", "specialty": "Editorial & Brand Identity", "bio": "Merancang sistem visual yang hangat dan terukur.", "contactLabel": "Hubungi Sinta", "contactUrl": "https://example.com/kontak/sinta" },
-    { "id": "cr-04", "name": "Dimas Saputra", "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=240&q=80", "specialty": "Prompt Engineering & AI Ops", "bio": "Menyusun workflow AI yang bisa diaudit untuk tim konten.", "contactLabel": "Hubungi Dimas", "contactUrl": "https://example.com/kontak/dimas" },
-    { "id": "cr-05", "name": "Ayu Lestari", "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=240&q=80", "specialty": "Conversion Copy & Audits", "bio": "Mengaudit halaman produk agar pesan lebih tajam.", "contactLabel": "Hubungi Ayu", "contactUrl": "https://example.com/kontak/ayu" },
-    { "id": "cr-06", "name": "Bima Santoso", "avatar": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=240&q=80", "specialty": "Spreadsheet & Finance Kits", "bio": "Mengubah laporan keuangan rumit jadi dashboard siap baca.", "contactLabel": "Hubungi Bima", "contactUrl": "https://example.com/kontak/bima" }
+    { "id": "cr-01", "name": "Nadia Kusuma", "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=240&q=80", "specialty": "Design Systems & UI Kit", "bio": "Membantu tim kecil merilis antarmuka konsisten lebih cepat.", "contactLabel": "Hubungi Nadia", "contactUrl": "https://github.com/Artsdio/MonetinShowcase" },
+    { "id": "cr-02", "name": "Raka Pratama", "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=240&q=80", "specialty": "Full-Stack & Automation", "bio": "Membangun utilitas web ringan dan otomasi alur kerja.", "contactLabel": "Hubungi Raka", "contactUrl": "https://github.com/Artsdio/MonetinShowcase" },
+    { "id": "cr-03", "name": "Sinta Wijaya", "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=240&q=80", "specialty": "Editorial & Brand Identity", "bio": "Merancang sistem visual yang hangat dan terukur.", "contactLabel": "Hubungi Sinta", "contactUrl": "https://github.com/Artsdio/MonetinShowcase" },
+    { "id": "cr-04", "name": "Dimas Saputra", "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=240&q=80", "specialty": "Prompt Engineering & AI Ops", "bio": "Menyusun workflow AI yang bisa diaudit untuk tim konten.", "contactLabel": "Hubungi Dimas", "contactUrl": "https://github.com/Artsdio/MonetinShowcase" },
+    { "id": "cr-05", "name": "Ayu Lestari", "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=240&q=80", "specialty": "Conversion Copy & Audits", "bio": "Mengaudit halaman produk agar pesan lebih tajam.", "contactLabel": "Hubungi Ayu", "contactUrl": "https://github.com/Artsdio/MonetinShowcase" },
+    { "id": "cr-06", "name": "Bima Santoso", "avatar": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=240&q=80", "specialty": "Spreadsheet & Finance Kits", "bio": "Mengubah laporan keuangan rumit jadi dashboard siap baca.", "contactLabel": "Hubungi Bima", "contactUrl": "https://github.com/Artsdio/MonetinShowcase" }
   ],
   "items": [
     {
@@ -37,185 +37,3 @@
       ],
       "video": { "hasDemo": true, "title": "Walkthrough 45 detik: kustomisasi blok hero", "duration": "0:45", "posterUrl": "https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&fit=crop&w=900&q=80", "embedUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4" },
       "problemSolved": "Menghemat waktu desain awal agar fokus ke validasi penawaran.",
-      "targetAudience": "Founder, freelancer, dan kreator produk digital.",
-      "deliverables": ["18 blok layout responsif", "Panduan tipografi & spasi", "Lisensi komersial terbatas"],
-      "ctaLabel": "Beli", "ctaUrl": "https://example.com/checkout/it-01"
-    },
-    {
-      "id": "it-02", "slug": "audit-kecepatan-web-48jam", "title": "Audit Kecepatan Web 48 Jam",
-      "oneLiner": "Laporan teknis prioritas perbaikan Core Web Vitals & aset.",
-      "categoryId": "cat-jasa", "creatorId": "cr-02", "priceLabel": "Mulai dari Rp350.000",
-      "isFeatured": true, "isNew": false, "publishedAt": "2026-12-05",
-      "thumbnail": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80",
-      "gallery": [
-        { "type": "image", "src": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80", "alt": "Dashboard metrik" },
-        { "type": "image", "src": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80", "alt": "Analisis skrip" }
-      ],
-      "video": { "hasDemo": true, "title": "Cuplikan ringkasan audit performa", "duration": "1:10", "posterUrl": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80", "embedUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4" },
-      "problemSolved": "Menghilangkan bottleneck skrip dan gambar yang memperlambat muat awal.",
-      "targetAudience": "Pemilik situs bisnis dan agensi kecil.",
-      "deliverables": ["Dokumen audit prioritas", "Daftar patch CSS/JS", "Sesi tanya-jawab 30 menit"],
-      "ctaLabel": "Hubungi Kreator", "ctaUrl": "https://example.com/kontak/raka"
-    },
-    {
-      "id": "it-03", "slug": "sistem-editorial-sosmed", "title": "Sistem Editorial Sosial",
-      "oneLiner": "Paket tata letak carousel & poster berkarakter majalah.",
-      "categoryId": "cat-produk-digital", "creatorId": "cr-03", "priceLabel": "Mulai dari Rp99.000",
-      "isFeatured": true, "isNew": true, "publishedAt": "2026-12-24",
-      "thumbnail": "https://images.unsplash.com/photo-1522542550221-31fd19575a2d?auto=format&fit=crop&w=900&q=80",
-      "gallery": [
-        { "type": "image", "src": "https://images.unsplash.com/photo-1522542550221-31fd19575a2d?auto=format&fit=crop&w=1200&q=80", "alt": "Grid editorial" },
-        { "type": "image", "src": "https://images.unsplash.com/photo-1545235617-9465d2a55698?auto=format&fit=crop&w=1200&q=80", "alt": "Komposisi tipografi" }
-      ],
-      "video": { "hasDemo": false },
-      "problemSolved": "Menjaga konsistensi visual mingguan tanpa terlihat repetitif.",
-      "targetAudience": "Kreator konten dan brand independen.",
-      "deliverables": ["24 template slide", "Panduan pairing font", "Contoh caption"],
-      "ctaLabel": "Beli", "ctaUrl": "https://example.com/checkout/it-03"
-    },
-    {
-      "id": "it-04", "slug": "brief-generator-ai-klien", "title": "Brief Generator AI Klien",
-      "oneLiner": "Alur prompt terstruktur untuk mengubah catatan rapat jadi scope.",
-      "categoryId": "cat-ai-tools", "creatorId": "cr-04", "priceLabel": "Gratis",
-      "isFeatured": true, "isNew": true, "publishedAt": "2026-12-27",
-      "thumbnail": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=900&q=80",
-      "gallery": [
-        { "type": "image", "src": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=80", "alt": "Alur AI" },
-        { "type": "image", "src": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80", "alt": "Struktur output" }
-      ],
-      "video": { "hasDemo": true, "title": "Demo konversi catatan rapat ke brief", "duration": "0:55", "posterUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=900&q=80", "embedUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4" },
-      "problemSolved": "Mengurangi miskomunikasi deliverable di awal proyek klien.",
-      "targetAudience": "Freelancer, studio kecil, dan product manager.",
-      "deliverables": ["Template JSON/Markdown", "Checklist risiko scope", "Contoh hasil"],
-      "ctaLabel": "Coba Demo", "ctaUrl": "https://example.com/demo/it-04"
-    },
-    {
-      "id": "it-05", "slug": "teardown-halaman-penawaran", "title": "Teardown Halaman Penawaran",
-      "oneLiner": "Review struktur pesan, bukti sosial, dan alur CTA produk.",
-      "categoryId": "cat-jasa", "creatorId": "cr-05", "priceLabel": "Mulai dari Rp275.000",
-      "isFeatured": false, "isNew": false, "publishedAt": "2026-11-28",
-      "thumbnail": "https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=900&q=80",
-      "gallery": [
-        { "type": "image", "src": "https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=1200&q=80", "alt": "Catatan copy" },
-        { "type": "image", "src": "https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=1200&q=80", "alt": "Draf headline" }
-      ],
-      "video": { "hasDemo": false },
-      "problemSolved": "Memperjelas nilai utama sebelum pengunjung meninggalkan halaman.",
-      "targetAudience": "Kreator kelas, SaaS awal, dan konsultan.",
-      "deliverables": ["Video review 15 menit", "Alternatif headline", "Peta keberatan audiens"],
-      "ctaLabel": "Hubungi Kreator", "ctaUrl": "https://example.com/kontak/ayu"
-    },
-    {
-      "id": "it-06", "slug": "tracker-arus-kas-studio", "title": "Tracker Arus Kas Studio",
-      "oneLiner": "Workbook proyeksi kas, invoice jatuh tempo, dan margin.",
-      "categoryId": "cat-produk-digital", "creatorId": "cr-06", "priceLabel": "Mulai dari Rp125.000",
-      "isFeatured": true, "isNew": false, "publishedAt": "2026-12-02",
-      "thumbnail": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=900&q=80",
-      "gallery": [
-        { "type": "image", "src": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1200&q=80", "alt": "Tabel kas" },
-        { "type": "image", "src": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80", "alt": "Grafik proyeksi" }
-      ],
-      "video": { "hasDemo": false },
-      "problemSolved": "Memberi visibilitas runway bulanan tanpa software akuntansi berat.",
-      "targetAudience": "Agensi kecil dan kreator mandiri.",
-      "deliverables": ["Sheet terproteksi", "Panduan input mingguan", "Contoh data"],
-      "ctaLabel": "Beli", "ctaUrl": "https://example.com/checkout/it-06"
-    },
-    {
-      "id": "it-07", "slug": "komponen-pricing-transparan", "title": "Komponen Pricing Transparan",
-      "oneLiner": "Blok perbandingan paket dengan toggle bulanan/tahunan.",
-      "categoryId": "cat-template", "creatorId": "cr-01", "priceLabel": "Gratis",
-      "isFeatured": false, "isNew": false, "publishedAt": "2026-11-15",
-      "thumbnail": "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=900&q=80",
-      "gallery": [
-        { "type": "image", "src": "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=1200&q=80", "alt": "Tabel harga" },
-        { "type": "image", "src": "https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&fit=crop&w=1200&q=80", "alt": "Mode gelap" }
-      ],
-      "video": { "hasDemo": false },
-      "problemSolved": "Memudahkan calon pembeli membandingkan paket di layar sempit.",
-      "targetAudience": "Pengembang web dan produk digital.",
-      "deliverables": ["Kode HTML/CSS bersih", "Dokumentasi token", "Contoh FAQ"],
-      "ctaLabel": "Coba Demo", "ctaUrl": "https://example.com/demo/it-07"
-    },
-    {
-      "id": "it-08", "slug": "webhook-notifier-ringan", "title": "Webhook Notifier Ringan",
-      "oneLiner": "Penerima notifikasi form & pembayaran dengan log sederhana.",
-      "categoryId": "cat-ai-tools", "creatorId": "cr-02", "priceLabel": "Mulai dari Rp190.000",
-      "isFeatured": false, "isNew": true, "publishedAt": "2026-12-22",
-      "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "gallery": [
-        { "type": "image", "src": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80", "alt": "Arsitektur" },
-        { "type": "image", "src": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80", "alt": "Log event" }
-      ],
-      "video": { "hasDemo": false },
-      "problemSolved": "Menghindari kehilangan prospek saat integrasi pihak ketiga tertunda.",
-      "targetAudience": "Maker dan tim operasional kecil.",
-      "deliverables": ["Skrip deploy", "Contoh payload", "Panduan keamanan"],
-      "ctaLabel": "Beli", "ctaUrl": "https://example.com/checkout/it-08"
-    },
-    {
-      "id": "it-09", "slug": "media-kit-interaktif-kreator", "title": "Media Kit Interaktif Kreator",
-      "oneLiner": "Struktur ringkas untuk pitch sponsor dan kolaborasi brand.",
-      "categoryId": "cat-template", "creatorId": "cr-03", "priceLabel": "Mulai dari Rp110.000",
-      "isFeatured": false, "isNew": false, "publishedAt": "2026-11-20",
-      "thumbnail": "https://images.unsplash.com/photo-1545235617-9465d2a55698?auto=format&fit=crop&w=900&q=80",
-      "gallery": [
-        { "type": "image", "src": "https://images.unsplash.com/photo-1545235617-9465d2a55698?auto=format&fit=crop&w=1200&q=80", "alt": "Halaman media kit" },
-        { "type": "image", "src": "https://images.unsplash.com/photo-1522542550221-31fd19575a2d?auto=format&fit=crop&w=1200&q=80", "alt": "Studi kasus" }
-      ],
-      "video": { "hasDemo": false },
-      "problemSolved": "Menyajikan portofolio kolaborasi tanpa file PDF berat.",
-      "targetAudience": "Kreator dan pembicara komunitas.",
-      "deliverables": ["Layout siap pakai", "Checklist rate card", "Panduan ekspor"],
-      "ctaLabel": "Beli", "ctaUrl": "https://example.com/checkout/it-09"
-    },
-    {
-      "id": "it-10", "slug": "qa-checklist-rilis-ai", "title": "QA Checklist Rilis AI",
-      "oneLiner": "Panduan evaluasi akurasi, halusinasi, dan batas privasi.",
-      "categoryId": "cat-produk-digital", "creatorId": "cr-04", "priceLabel": "Mulai dari Rp79.000",
-      "isFeatured": false, "isNew": false, "publishedAt": "2026-11-10",
-      "thumbnail": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=900&q=80",
-      "gallery": [
-        { "type": "image", "src": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80", "alt": "Matriks QA" },
-        { "type": "image", "src": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=80", "alt": "Alur uji" }
-      ],
-      "video": { "hasDemo": false },
-      "problemSolved": "Menurunkan risiko output keliru sebelum fitur AI dibuka ke publik.",
-      "targetAudience": "Tim produk dan konsultan AI.",
-      "deliverables": ["Rubrik penilaian", "Template laporan insiden", "Contoh kasus"],
-      "ctaLabel": "Beli", "ctaUrl": "https://example.com/checkout/it-10"
-    },
-    {
-      "id": "it-11", "slug": "paket-email-onboarding-5-seri", "title": "Paket Email Onboarding 5 Seri",
-      "oneLiner": "Kerangka pesan selamat datang untuk aktivasi pengguna baru.",
-      "categoryId": "cat-produk-digital", "creatorId": "cr-05", "priceLabel": "Mulai dari Rp135.000",
-      "isFeatured": false, "isNew": true, "publishedAt": "2026-12-26",
-      "thumbnail": "https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=900&q=80",
-      "gallery": [
-        { "type": "image", "src": "https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=1200&q=80", "alt": "Draf email" },
-        { "type": "image", "src": "https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=1200&q=80", "alt": "Alur retensi" }
-      ],
-      "video": { "hasDemo": false },
-      "problemSolved": "Membantu pengguna baru merasakan manfaat pertama lebih cepat.",
-      "targetAudience": "Produk digital, SaaS, dan newsletter.",
-      "deliverables": ["5 kerangka email", "Variasi subjek", "Catatan timing"],
-      "ctaLabel": "Beli", "ctaUrl": "https://example.com/checkout/it-11"
-    },
-    {
-      "id": "it-12", "slug": "kalkulator-hpp-produk-digital", "title": "Kalkulator HPP Produk Digital",
-      "oneLiner": "Simulasi biaya produksi, fee pembayaran, dan titik impas.",
-      "categoryId": "cat-ai-tools", "creatorId": "cr-06", "priceLabel": "Gratis",
-      "isFeatured": true, "isNew": false, "publishedAt": "2026-12-10",
-      "thumbnail": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=80",
-      "gallery": [
-        { "type": "image", "src": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80", "alt": "Simulasi HPP" },
-        { "type": "image", "src": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1200&q=80", "alt": "Ringkasan margin" }
-      ],
-      "video": { "hasDemo": false },
-      "problemSolved": "Menghindari penetapan harga di bawah biaya operasional tersembunyi.",
-      "targetAudience": "Kreator pemula dan manajer produk.",
-      "deliverables": ["Model kalkulasi", "Skenario diskon", "Catatan pajak/fee"],
-      "ctaLabel": "Coba Demo", "ctaUrl": "https://example.com/demo/it-12"
-    }
-  ]
-}
